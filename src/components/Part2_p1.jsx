@@ -1,6 +1,6 @@
 import React from 'react'
 import { Container, Row } from 'react-bootstrap'
-import Clander from './clander'
+import Clander from './Clander'
 import Imgtext from './Imgtext'
 import Part3_p1 from './Part3_p1'
 
